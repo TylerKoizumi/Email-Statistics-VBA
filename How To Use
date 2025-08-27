@@ -1,0 +1,4 @@
+How to run:
+Just add or paste the script into a new module using VBA ribbon in outlook
+Then run the macro and it will create a excel with both email count and attachment statisitcs per folder
+It may take some time so do not click out or try to edit the excel script while it is running
